@@ -1,0 +1,24 @@
+# ===== 로컬 환경 설정 (비밀 값이 들어가는 파일) =====
+.env
+.env.*
+!.env.example
+
+# ===== 로컬 전용 공개 설정 =====
+# config.js는 GitHub Pages 라이브 사이트(https://aideaya.github.io/kpi/)가
+# <script src="./config.js">로 직접 읽으므로 저장소에 그대로 남겨 둡니다.
+# 이미 추적 중인 파일이라 여기에 적어도 계속 배포되며, 앞으로 실수로
+# 추가되는 환경 설정 파일을 막는 용도입니다. (git rm --cached 금지)
+config.js
+
+# ===== 의존성·빌드 산출물 =====
+node_modules/
+dist/
+build/
+coverage/
+
+# ===== OS·에디터·로그 =====
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
